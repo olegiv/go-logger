@@ -3,7 +3,7 @@
 ## Project
 
 This repository is a reusable Go logging library, not an application.
-Use Go 1.27.1 or later; `go.mod` is the source of truth for Go and module versions.
+Use Go 1.27.5 or later; `go.mod` is the source of truth for Go and module versions.
 Use idiomatic Go and gofmt. Preserve the exported API unless a change is requested.
 
 - `logger.go` embeds zerolog and adds configuration, file rotation, and context helpers.
@@ -16,7 +16,7 @@ Use idiomatic Go and gofmt. Preserve the exported API unless a change is request
 
 ## Validation
 
-Use Go 1.27.1 and golangci-lint v2.14.0 to match CI. For Go changes, run:
+Use Go 1.27.5 and golangci-lint v2.14.0 to match CI. For Go changes, run:
 
 ```bash
 go build -mod=readonly ./...

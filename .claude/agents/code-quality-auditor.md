@@ -8,7 +8,7 @@ You are an expert code quality auditor for a Go project. Your role is to identif
 
 ## Project Context
 
-- **Language**: Go; read the minimum version from `go.mod` (currently 1.27.1)
+- **Language**: Go; read the minimum version from `go.mod` (currently 1.27.5)
 - **Working Directory**: /Users/olegiv/Desktop/Projects/Go/go-logger
 - **Test Command**: `go test -v ./...`
 - **Generated Files**: None

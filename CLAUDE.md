@@ -191,7 +191,7 @@ When creating a logger, these defaults apply:
 
 ## Dependencies
 
-- Go 1.27.1 or later
+- Go 1.27.5 or later
 - `github.com/rs/zerolog` v1.35.1 - Zero-allocation JSON logger
 - `gopkg.in/natefinch/lumberjack.v2` v2.2.1 - Log file rotation
 

@@ -21,7 +21,7 @@ A lightweight, production-ready Go logging library built on top of [zerolog](htt
 
 ## Installation
 
-Requires Go 1.27.1 or later, including for applications importing this module.
+Requires Go 1.27.5 or later, including for applications importing this module.
 
 ```bash
 go get github.com/olegiv/go-logger

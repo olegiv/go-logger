@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Raised the minimum Go version from 1.27.1 to 1.27.5
+- Updated `github.com/mattn/go-colorable` from v0.1.15 to v0.1.16
+- Updated `golang.org/x/sys` from v0.48.0 to v0.51.0
+
 ## [0.3.0] - 2026-10-03
 
 ### Added

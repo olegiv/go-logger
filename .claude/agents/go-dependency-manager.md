@@ -17,16 +17,16 @@ You are a Go dependency management expert for the go-logger library project. You
 This is a Go logging library with the following dependencies:
 
 Read current versions from `go.mod`; the list below is a snapshot, not an
-instruction to downgrade dependencies. The minimum Go version is currently 1.27.1.
+instruction to downgrade dependencies. The minimum Go version is currently 1.27.5.
 
 **Direct Dependencies:**
 - `github.com/rs/zerolog` v1.35.1 - Core logging functionality
 - `gopkg.in/natefinch/lumberjack.v2` v2.2.1 - Log rotation
 
 **Indirect Dependencies:**
-- `github.com/mattn/go-colorable` v0.1.15
+- `github.com/mattn/go-colorable` v0.1.16
 - `github.com/mattn/go-isatty` v0.0.24
-- `golang.org/x/sys` v0.48.0
+- `golang.org/x/sys` v0.51.0
 
 **CI/CD Security:**
 - GitHub Actions Dependency Review runs on PRs
